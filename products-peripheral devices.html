@@ -1,3 +1,5 @@
+以下是您提供的周边设备页面完整HTML代码。它新增了四款产品，分别对应带DSP与物联网功能的专业功放、智慧运算终端及会议麦克风，并保留了多语言切换与图片轮播功能。
+```html
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -6,8 +8,8 @@
 
     <!-- ===== SEO 基础标签 ===== -->
     <link rel="canonical" href="https://www.ldmeting.com/products-peripheral%20devices.html" />
-    <meta name="description" content="LDMETING 专业音频周边设备，包含反馈抑制器、音箱处理器、电源时序器、天线放大器、调音台等，为会议系统提供完整配套解决方案。" />
-    <meta name="keywords" content="反馈抑制器,音箱处理器,电源时序器,天线放大器,调音台,音频周边设备,LDMETING" />
+    <meta name="description" content="LDMETING 专业音频周边设备，包含反馈抑制器、音箱处理器、电源时序器、天线放大器、调音台、数字功放及智慧运算终端等，为会议系统提供完整配套解决方案。" />
+    <meta name="keywords" content="反馈抑制器,音箱处理器,电源时序器,天线放大器,调音台,数字功放,智慧运算终端,音频周边设备,LDMETING" />
     <meta name="google-site-verification" content="iPeL4d5MSvNHtI0my8gCsQvVTQ1eyYuKUrq1rhNLzIA" />
 
     <!-- ===== 多语言 hreflang ===== -->
@@ -167,7 +169,97 @@
             { id: 12, name: "智慧运算中心", params: ["音频处理模块、视频处理模块、音视频矩阵模块、DSP数字信号处理模块、中控功能模块和时序器功能模块", "支持音乐播放、录制和软视频会议", "通过可视化界面监测输入输出通道实时状态"], desc: "集音频、视频、矩阵、DSP、中控、时序器六大功能于一体的一站式智能会议核心设备。", images: ["/images/1-5/dsp1010p.jpg"] },
             { id: 13, name: "电源时序器", params: ["采用MCU控制，使时序时间更准确", "采用80A空气开关提供过流保护", "LED数码管电源电压指示", "RS232串口控制、凤凰控制口", "提供6路直流12V/1.2A输出、1路USB接口的DC5V输出", "每路交流输出电源带独立控制按键和LED指示灯"], desc: "专业级电源时序管理设备，保障系统设备安全有序启动。", images: ["/images/1-5/dsp3000d.jpg"] },
             { id: 14, name: "数字音频处理器", params: ["10路模拟信号输入/输出", "支持AFC、AEC、ANS、AGC、PEQ、延时、分频、矩阵等功能", "支持物联网平台远程管控", "支持场景预设，最大16组场景"], desc: "专业级DSP数字音频处理，为各类会议场景提供卓越的音质优化。", images: ["/images/1-5/dy14r.jpg"] },
-            { id: 15, name: "设备管控主机", params: ["B/S网页架构，统一设备统筹管理", "物联网可视化搭建，拖拽式组网布局", "设备在线管控、故障自动提醒", "多区域划分，精细化权限管理", "兼容视频监控接入，环境传感联动"], desc: "一站式设备管控平台，实现全场景智能化运维管理。", images: ["/images/1-5/zk130k.jpg"] }
+            { id: 15, name: "设备管控主机", params: ["B/S网页架构，统一设备统筹管理", "物联网可视化搭建，拖拽式组网布局", "设备在线管控、故障自动提醒", "多区域划分，精细化权限管理", "兼容视频监控接入，环境传感联动"], desc: "一站式设备管控平台，实现全场景智能化运维管理。", images: ["/images/1-5/zk130k.jpg"] },
+            { 
+                id: 16, 
+                name: "DSP数字功放（2×1050W/4Ω，物联网远程管控）", 
+                params: [
+                    "具备物联网运维管理平台接入，网线连接远程控制待机/开关/静音/增益，实时监控电压、温度、电流、功率及工作状态",
+                    "内置DSP模块，电脑软件调试音效，智能化网络监测功放与DSP状态",
+                    "联机自动识别型号、修改设备名/号、固件升级",
+                    "保护功能：电源软启动、短路、过载、直流、过热、变压器过热、DC漂移等多重检测保护",
+                    "输入输出7段参量均衡，增益-20dB至15dB（步进0.1dB），Q值0.404-28.852，滤波器模式：EQ/高架/低架/一阶全通/二阶全通，直通/全直通/复位",
+                    "输出高低通滤波器3种类型，6dB至48dB可调8阶衰减斜率",
+                    "输入通道：静音、增益、噪声门、延时、相位、分频、均衡",
+                    "输出通道：静音、增益、延时、相位、分频、均衡、压限",
+                    "25个用户程序保存与调用，支持设备参数锁定和解锁",
+                    "额定功率：2×1050W/4Ω，桥接1×2100W/8Ω",
+                    "频率响应：20Hz～20kHz（±1dB）；总谐波失真≤0.1%",
+                    "串音衰减≥70dB；增益差≤1dB；信噪比（A计权）≥100dB",
+                    "阻尼系数（8Ω 20Hz-200Hz）≥250",
+                    "电压适应范围：AC110-242V，50Hz/60Hz",
+                    "具有接入智慧设备物联管理平台功能，实现远程可视化管理"
+                ], 
+                desc: "专业级DSP数字功放，支持物联网远程管控与实时状态监测，具备多重保护与强大音频处理能力。",
+                images: [] 
+            },
+            { 
+                id: 17, 
+                name: "DSP数字功放（2×1800W/4Ω，高功率物联网版）", 
+                params: [
+                    "具备物联网运维管理平台接入，网线连接远程控制待机/开关/静音/增益，实时监控电压、温度、电流、功率及工作状态",
+                    "内置DSP模块，电脑软件调试音效，智能化网络监测功放与DSP状态",
+                    "联机自动识别型号、修改设备名/号、固件升级",
+                    "保护功能：电源软启动、短路、过载、直流、过热、变压器过热、DC漂移等多重检测保护",
+                    "输入输出7段参量均衡，增益-20dB至15dB（步进0.1dB），Q值0.404-28.852，滤波器模式：EQ/高架/低架/一阶全通/二阶全通，直通/全直通/复位",
+                    "输出高低通滤波器3种类型，6dB至48dB可调8阶衰减斜率",
+                    "输入通道：静音、增益、噪声门、延时、相位、分频、均衡",
+                    "输出通道：静音、增益、延时、相位、分频、均衡、压限",
+                    "25个用户程序保存与调用，支持设备参数锁定和解锁",
+                    "额定功率：2×1800W/4Ω，桥接1×3600W/8Ω",
+                    "频率响应：20Hz～20kHz（±1dB）；总谐波失真≤0.1%",
+                    "串音衰减≥70dB；增益差≤1dB；信噪比（A计权）≥100dB",
+                    "阻尼系数（8Ω 20Hz-200Hz）≥250",
+                    "电压适应范围：AC110-242V，50Hz/60Hz",
+                    "具有接入智慧设备物联管理平台功能，实现远程可视化管理"
+                ], 
+                desc: "大功率DSP数字功放，支持物联网远程管控与实时监测，具备全面的保护机制和强大的音频处理能力。",
+                images: [] 
+            },
+            { 
+                id: 18, 
+                name: "智慧运算终端（8路电源时序+4K视频矩阵+DSP）", 
+                params: [
+                    "1路485接口，5路RS232接口，1路以太网接口，1路USB接口；8路三脚电源插头接口",
+                    "模拟输入8路、模拟输出8路；4路HDMI输入、2路HDMI输出",
+                    "可同时发送音频及视频信号，视频最大支持4K分辨率，支持手机/平板/电脑端及设备端切换",
+                    "8路电源时序器接口状态指示灯显示，视频矩阵状态指示灯显示；8路电源时序总开关按钮、视频4×2矩阵切换按钮",
+                    "电源时序器可独立编辑开、关",
+                    "集成音频处理、视频处理、音视频矩阵、DSP数字信号处理、中控功能、时序器六大模块",
+                    "支持音乐播放、录制和软视频会议",
+                    "可视化界面监测输入输出通道实时状态，支持可视化编程",
+                    "支持手机/平板操控音视频及环境系统，具备信号状态实时监测",
+                    "支持多台设备组网运行，同一局域网内同一控制程序控制多台设备",
+                    "内置中央控制处理器，集成图形控制组件，可控制矩阵、投影、幕布、灯光、窗帘、电源等第三方设备",
+                    "输入增益：0/6/12/18/24/30/36/42/48dB；幻象电源：+48V",
+                    "频率响应：（20~20kHz）±0.5dB；最大电平：+18dBu",
+                    "输入动态范围：≥110dB；输出动态范围：≥112dB",
+                    "系统延时：<3ms",
+                    "平台识别设备id、设备名称、设备离线在线状态实时监测",
+                    "连接互联网可对接物联网平台，音频信号状态实时显示，可通过云平台控制音频功能（场景调用、音频矩阵路由、各路音量大小、静音等）",
+                    "具有接入智慧设备物联管理平台功能，实现远程可视化管理"
+                ], 
+                desc: "集音频处理、视频矩阵、电源时序、中控、DSP、物联网平台对接于一体的智慧运算终端，支持4K视频与远程可视化管控。",
+                images: [] 
+            },
+            { 
+                id: 19, 
+                name: "会议麦克风（双咪阵列/大膜拾音/48V幻象）", 
+                params: [
+                    "单体：Φ72mm纯金镀膜电容传声器大膜拾音头，语音清晰柔和，拾音距离远、噪声低、保真度高",
+                    "底座规格：直径240mm，高60mm（另有250mm/70mm款可选）",
+                    "双咪结构组成阵列式拾音，2路单独输出",
+                    "拾音头可上、下方向≥90°旋转，话筒杆可高低与角度调节",
+                    "换能方式：ECM电容式；指向性：心形指向",
+                    "频率响应：45Hz-16KHz；输出阻抗：≤2KΩ",
+                    "灵敏度：-41dB±2dB；输出：卡侬式（平衡双线输出）",
+                    "供电电压：48V；参考拾音距离：10-40cm",
+                    "可调节高度：最高1.8米",
+                    "适用于会议、演讲、合唱等专用场合"
+                ], 
+                desc: "大膜拾音头与双咪阵列设计，语音清晰柔和，保真度高，适合高端会议、演讲及合唱场景。",
+                images: [] 
+            }
         ],
         en: [
             { id: 1, name: "AT-200 Adaptive 2-in/2-out Feedback Suppressor", params: ["3-band EQ (Bass/Mid/Treble)", "USB Port for PC Software Connection", "RS-232 Control Interface"], desc: "No need for manual tuning, digital automatic adaptation to acoustic environment for powerful feedback suppression.", images: ["/images/1-5/at200.jpg"] },
@@ -184,7 +276,97 @@
             { id: 12, name: "Smart Computing Center", params: ["Audio Processing, Video Processing, Matrix Switching, DSP, Control System, Power Sequencer", "Music Playback, Recording & Video Conferencing", "Visualized Real-time Monitoring of I/O Channels"], desc: "All-in-one smart conference core device integrating audio, video, matrix, DSP, control, and power sequencing.", images: ["/images/1-5/dsp1010p.jpg"] },
             { id: 13, name: "Power Sequencer", params: ["MCU Control for Accurate Timing", "80A Circuit Breaker for Overcurrent Protection", "LED Digital Voltage Display", "RS-232 & Phoenix Control Ports", "6-Channel 12V/1.2A DC Output + 1 USB 5V Output", "Independent Control Buttons & LED Indicators for Each Output"], desc: "Professional power sequencing device ensuring safe and orderly power-up of system equipment.", images: ["/images/1-5/dsp3000d.jpg"] },
             { id: 14, name: "Digital Audio Processor", params: ["10-Channel Analog Input/Output", "AFC, AEC, ANS, AGC, PEQ, Delay, Crossover, Matrix", "IoT Platform Remote Management", "Scene Presets, Up to 16 Scenes"], desc: "Professional DSP audio processing delivering superior sound quality optimization for various conference scenarios.", images: ["/images/1-5/dy14r.jpg"] },
-            { id: 15, name: "Device Management & Control Host", params: ["B/S Web Architecture for Unified Management", "Visual IoT Configuration with Drag-and-drop", "Online Device Control & Auto Fault Alerts", "Multi-zone & Permission Management", "Video Surveillance & Environmental Sensor Integration"], desc: "All-in-one device management platform for intelligent operations across all scenarios.", images: ["/images/1-5/zk130k.jpg"] }
+            { id: 15, name: "Device Management & Control Host", params: ["B/S Web Architecture for Unified Management", "Visual IoT Configuration with Drag-and-drop", "Online Device Control & Auto Fault Alerts", "Multi-zone & Permission Management", "Video Surveillance & Environmental Sensor Integration"], desc: "All-in-one device management platform for intelligent operations across all scenarios.", images: ["/images/1-5/zk130k.jpg"] },
+            { 
+                id: 16, 
+                name: "DSP Digital Amplifier (2×1050W/4Ω, IoT Remote Control)", 
+                params: [
+                    "IoT O&M platform access, remote control of standby/on/off/mute/gain via network cable, real-time monitoring of voltage, temperature, current, power and working status",
+                    "Built-in DSP module, PC software for audio debugging, intelligent network monitoring of amplifier and DSP status",
+                    "Auto model identification, device name/number modification, firmware upgrade",
+                    "Protection: soft start, short circuit, overload, DC, overheat, transformer overheat, DC drift and multiple detection protections",
+                    "Input/output 7-band parametric EQ, gain -20dB to 15dB (0.1dB step), Q 0.404-28.852, filter modes: EQ, high shelf, low shelf, 1st-order all-pass, 2nd-order all-pass, with bypass/all-bypass/reset",
+                    "Output high/low pass filter: 3 types, 6dB to 48dB adjustable 8th-order slope",
+                    "Input channels: mute, gain, noise gate, delay, phase, crossover, EQ",
+                    "Output channels: mute, gain, delay, phase, crossover, EQ, limiter",
+                    "25 user programs save & recall, device parameter lock/unlock",
+                    "Rated power: 2×1050W/4Ω, bridge 1×2100W/8Ω",
+                    "Frequency response: 20Hz～20kHz (±1dB); THD ≤0.1%",
+                    "Crosstalk attenuation ≥70dB; gain difference ≤1dB; SNR (A-weighted) ≥100dB",
+                    "Damping factor (8Ω 20Hz-200Hz) ≥250",
+                    "Voltage range: AC110-242V, 50Hz/60Hz",
+                    "Access to smart device IoT management platform for remote visual management"
+                ], 
+                desc: "Professional DSP digital amplifier with IoT remote control and real-time monitoring, multiple protections and powerful audio processing.",
+                images: [] 
+            },
+            { 
+                id: 17, 
+                name: "DSP Digital Amplifier (2×1800W/4Ω, High-Power IoT Version)", 
+                params: [
+                    "IoT O&M platform access, remote control of standby/on/off/mute/gain via network cable, real-time monitoring of voltage, temperature, current, power and working status",
+                    "Built-in DSP module, PC software for audio debugging, intelligent network monitoring of amplifier and DSP status",
+                    "Auto model identification, device name/number modification, firmware upgrade",
+                    "Protection: soft start, short circuit, overload, DC, overheat, transformer overheat, DC drift and multiple detection protections",
+                    "Input/output 7-band parametric EQ, gain -20dB to 15dB (0.1dB step), Q 0.404-28.852, filter modes: EQ, high shelf, low shelf, 1st-order all-pass, 2nd-order all-pass, with bypass/all-bypass/reset",
+                    "Output high/low pass filter: 3 types, 6dB to 48dB adjustable 8th-order slope",
+                    "Input channels: mute, gain, noise gate, delay, phase, crossover, EQ",
+                    "Output channels: mute, gain, delay, phase, crossover, EQ, limiter",
+                    "25 user programs save & recall, device parameter lock/unlock",
+                    "Rated power: 2×1800W/4Ω, bridge 1×3600W/8Ω",
+                    "Frequency response: 20Hz～20kHz (±1dB); THD ≤0.1%",
+                    "Crosstalk attenuation ≥70dB; gain difference ≤1dB; SNR (A-weighted) ≥100dB",
+                    "Damping factor (8Ω 20Hz-200Hz) ≥250",
+                    "Voltage range: AC110-242V, 50Hz/60Hz",
+                    "Access to smart device IoT management platform for remote visual management"
+                ], 
+                desc: "High-power DSP digital amplifier with IoT remote control and real-time monitoring, comprehensive protection and powerful audio processing.",
+                images: [] 
+            },
+            { 
+                id: 18, 
+                name: "Smart Computing Terminal (8-Ch Power Sequencer + 4K Video Matrix + DSP)", 
+                params: [
+                    "1×485, 5×RS232, 1×Ethernet, 1×USB; 8×3-pin power outlets",
+                    "8 analog inputs, 8 analog outputs; 4×HDMI inputs, 2×HDMI outputs",
+                    "Simultaneous audio & video transmission, video up to 4K, switchable via mobile/tablet/PC or on-device",
+                    "8-channel power sequencer status LEDs, video matrix status LEDs; 8-channel master power switch, 4×2 video matrix switching buttons",
+                    "Power sequencer independently editable on/off",
+                    "Integrated audio processing, video processing, A/V matrix, DSP, central control, and power sequencer modules",
+                    "Supports music playback, recording and soft video conferencing",
+                    "Visual interface for real-time I/O monitoring and visual programming",
+                    "Mobile/tablet control of AV and environment systems, real-time signal status monitoring",
+                    "Multi-device networking, control multiple devices via same program within LAN",
+                    "Built-in central control processor with graphical control components for matrix, projector, screen, lighting, curtain, power and third-party devices",
+                    "Input gain: 0/6/12/18/24/30/36/42/48dB; Phantom power: +48V",
+                    "Frequency response: (20~20kHz) ±0.5dB; Max level: +18dBu",
+                    "Input dynamic range: ≥110dB; Output dynamic range: ≥112dB",
+                    "System latency: <3ms",
+                    "Platform identifies device ID, device name, online/offline status in real time",
+                    "Internet connection to IoT platform, real-time audio status display, cloud control of audio functions (scene recall, matrix routing, volume, mute, etc.)",
+                    "Access to smart device IoT management platform for remote visual management"
+                ], 
+                desc: "All-in-one smart computing terminal integrating audio processing, video matrix, power sequencing, central control, DSP, and IoT platform access, supporting 4K video and remote visual management.",
+                images: [] 
+            },
+            { 
+                id: 19, 
+                name: "Conference Microphone (Dual-Mic Array/Large Diaphragm/48V Phantom)", 
+                params: [
+                    "Φ72mm pure gold-sputtered condenser large diaphragm pickup, clear and soft voice, long pickup distance, low noise, high fidelity",
+                    "Base: diameter 240mm, height 60mm (250mm/70mm optional)",
+                    "Dual-mic array structure, 2 separate outputs",
+                    "Pickup head rotates ≥90° up/down; gooseneck height and angle adjustable",
+                    "Transducer: ECM condenser; Directivity: Cardioid",
+                    "Frequency response: 45Hz-16KHz; Output impedance: ≤2KΩ",
+                    "Sensitivity: -41dB±2dB; Output: XLR balanced dual-line",
+                    "Power supply: 48V; Reference pickup distance: 10-40cm",
+                    "Adjustable height: up to 1.8m",
+                    "Suitable for conference, speech, choir and other dedicated occasions"
+                ], 
+                desc: "Large diaphragm pickup and dual-mic array design, clear and soft voice, high fidelity, suitable for premium conference, speech and choir scenarios.",
+                images: [] 
+            }
         ],
         es: [
             { id: 1, name: "AT-200 Supresor de Retroalimentación Adaptativo 2-in/2-out", params: ["Ecualizador de 3 bandas (Graves/Medios/Agudos)", "Puerto USB para Software PC", "Interfaz de Control RS-232"], desc: "Sin necesidad de ajuste manual, adaptación digital automática al entorno acústico para una potente supresión de retroalimentación.", images: ["/images/1-5/at200.jpg"] },
@@ -201,7 +383,97 @@
             { id: 12, name: "Centro de Computación Inteligente", params: ["Procesamiento de Audio, Video, Matriz, DSP, Control y Secuenciador", "Reproducción de Música, Grabación y Videoconferencia", "Monitoreo Visual en Tiempo Real de Canales I/O"], desc: "Dispositivo central todo-en-uno que integra audio, video, matriz, DSP, control y secuenciación de alimentación.", images: ["/images/1-5/dsp1010p.jpg"] },
             { id: 13, name: "Secuenciador de Alimentación", params: ["Control MCU para Temporización Precisa", "Interruptor de 80A para Protección contra Sobrecorriente", "Pantalla Digital de Voltaje LED", "Puertos RS-232 y Phoenix", "Salida DC 12V/1.2A de 6 Canales + USB 5V", "Controles Independientes e Indicadores LED para cada Salida"], desc: "Dispositivo profesional de secuenciación de alimentación para encendido seguro y ordenado.", images: ["/images/1-5/dsp3000d.jpg"] },
             { id: 14, name: "Procesador de Audio Digital", params: ["Entrada/Salida Analógica de 10 Canales", "AFC, AEC, ANS, AGC, PEQ, Retardo, Crossover, Matriz", "Gestión Remota IoT", "Presets de Escena, Hasta 16 Escenas"], desc: "Procesamiento DSP profesional para una calidad de sonido superior en diversos escenarios de conferencias.", images: ["/images/1-5/dy14r.jpg"] },
-            { id: 15, name: "Host de Gestión y Control de Dispositivos", params: ["Arquitectura Web B/S para Gestión Unificada", "Configuración IoT Visual con Arrastrar y Soltar", "Control en Línea y Alertas de Fallos", "Gestión de Zonas y Permisos", "Integración con Videovigilancia y Sensores Ambientales"], desc: "Plataforma integral de gestión de dispositivos para operaciones inteligentes en todos los escenarios.", images: ["/images/1-5/zk130k.jpg"] }
+            { id: 15, name: "Host de Gestión y Control de Dispositivos", params: ["Arquitectura Web B/S para Gestión Unificada", "Configuración IoT Visual con Arrastrar y Soltar", "Control en Línea y Alertas de Fallos", "Gestión de Zonas y Permisos", "Integración con Videovigilancia y Sensores Ambientales"], desc: "Plataforma integral de gestión de dispositivos para operaciones inteligentes en todos los escenarios.", images: ["/images/1-5/zk130k.jpg"] },
+            { 
+                id: 16, 
+                name: "Amplificador Digital DSP (2×1050W/4Ω, Control Remoto IoT)", 
+                params: [
+                    "Acceso a plataforma IoT, control remoto de standby/encendido/apagado/silencio/ganancia vía red, monitoreo en tiempo real de voltaje, temperatura, corriente, potencia y estado",
+                    "Módulo DSP integrado, software PC para ajuste de audio, monitoreo de red inteligente del amplificador y DSP",
+                    "Identificación automática de modelo, modificación de nombre/número de dispositivo, actualización de firmware",
+                    "Protección: arranque suave, cortocircuito, sobrecarga, DC, sobretemperatura, sobretemperatura de transformador, deriva DC y múltiples protecciones",
+                    "EQ paramétrico de 7 bandas entrada/salida, ganancia -20dB a 15dB (paso 0.1dB), Q 0.404-28.852, modos de filtro: EQ, high shelf, low shelf, all-pass 1er orden, all-pass 2do orden, con bypass/todo-bypass/reset",
+                    "Filtro paso alto/bajo de salida: 3 tipos, 6dB a 48dB pendiente ajustable de 8º orden",
+                    "Canales de entrada: silencio, ganancia, puerta de ruido, retardo, fase, crossover, EQ",
+                    "Canales de salida: silencio, ganancia, retardo, fase, crossover, EQ, limitador",
+                    "25 programas de usuario para guardar y recuperar, bloqueo/desbloqueo de parámetros",
+                    "Potencia nominal: 2×1050W/4Ω, puente 1×2100W/8Ω",
+                    "Respuesta de frecuencia: 20Hz～20kHz (±1dB); THD ≤0.1%",
+                    "Atenuación de diafonía ≥70dB; diferencia de ganancia ≤1dB; SNR (ponderada A) ≥100dB",
+                    "Factor de amortiguamiento (8Ω 20Hz-200Hz) ≥250",
+                    "Rango de voltaje: AC110-242V, 50Hz/60Hz",
+                    "Acceso a plataforma de gestión IoT para gestión visual remota"
+                ], 
+                desc: "Amplificador digital DSP profesional con control remoto IoT y monitoreo en tiempo real, múltiples protecciones y potente procesamiento de audio.",
+                images: [] 
+            },
+            { 
+                id: 17, 
+                name: "Amplificador Digital DSP (2×1800W/4Ω, Versión IoT de Alta Potencia)", 
+                params: [
+                    "Acceso a plataforma IoT, control remoto de standby/encendido/apagado/silencio/ganancia vía red, monitoreo en tiempo real de voltaje, temperatura, corriente, potencia y estado",
+                    "Módulo DSP integrado, software PC para ajuste de audio, monitoreo de red inteligente del amplificador y DSP",
+                    "Identificación automática de modelo, modificación de nombre/número de dispositivo, actualización de firmware",
+                    "Protección: arranque suave, cortocircuito, sobrecarga, DC, sobretemperatura, sobretemperatura de transformador, deriva DC y múltiples protecciones",
+                    "EQ paramétrico de 7 bandas entrada/salida, ganancia -20dB a 15dB (paso 0.1dB), Q 0.404-28.852, modos de filtro: EQ, high shelf, low shelf, all-pass 1er orden, all-pass 2do orden, con bypass/todo-bypass/reset",
+                    "Filtro paso alto/bajo de salida: 3 tipos, 6dB a 48dB pendiente ajustable de 8º orden",
+                    "Canales de entrada: silencio, ganancia, puerta de ruido, retardo, fase, crossover, EQ",
+                    "Canales de salida: silencio, ganancia, retardo, fase, crossover, EQ, limitador",
+                    "25 programas de usuario para guardar y recuperar, bloqueo/desbloqueo de parámetros",
+                    "Potencia nominal: 2×1800W/4Ω, puente 1×3600W/8Ω",
+                    "Respuesta de frecuencia: 20Hz～20kHz (±1dB); THD ≤0.1%",
+                    "Atenuación de diafonía ≥70dB; diferencia de ganancia ≤1dB; SNR (ponderada A) ≥100dB",
+                    "Factor de amortiguamiento (8Ω 20Hz-200Hz) ≥250",
+                    "Rango de voltaje: AC110-242V, 50Hz/60Hz",
+                    "Acceso a plataforma de gestión IoT para gestión visual remota"
+                ], 
+                desc: "Amplificador digital DSP de alta potencia con control remoto IoT y monitoreo en tiempo real, protección integral y potente procesamiento de audio.",
+                images: [] 
+            },
+            { 
+                id: 18, 
+                name: "Terminal de Computación Inteligente (Secuenciador 8 Canales + Matriz de Video 4K + DSP)", 
+                params: [
+                    "1×485, 5×RS232, 1×Ethernet, 1×USB; 8 tomas de alimentación de 3 patas",
+                    "8 entradas analógicas, 8 salidas analógicas; 4 entradas HDMI, 2 salidas HDMI",
+                    "Transmisión simultánea de audio y video, video hasta 4K, conmutación vía móvil/tablet/PC o en el dispositivo",
+                    "LEDs de estado del secuenciador de 8 canales, LEDs de estado de matriz de video; botón maestro de encendido de 8 canales, botones de conmutación de matriz 4×2",
+                    "Secuenciador de alimentación editable independientemente encendido/apagado",
+                    "Integra módulos de procesamiento de audio, procesamiento de video, matriz AV, DSP, control central y secuenciador",
+                    "Soporta reproducción de música, grabación y videoconferencia suave",
+                    "Interfaz visual para monitoreo de I/O en tiempo real y programación visual",
+                    "Control móvil/tablet de sistemas AV y ambientales, monitoreo de estado de señal en tiempo real",
+                    "Redes multi-dispositivo, control de múltiples dispositivos vía mismo programa en LAN",
+                    "Procesador de control central integrado con componentes gráficos para matriz, proyector, pantalla, iluminación, cortina, alimentación y dispositivos de terceros",
+                    "Ganancia de entrada: 0/6/12/18/24/30/36/42/48dB; Alimentación phantom: +48V",
+                    "Respuesta de frecuencia: (20~20kHz) ±0.5dB; Nivel máximo: +18dBu",
+                    "Rango dinámico de entrada: ≥110dB; Rango dinámico de salida: ≥112dB",
+                    "Latencia del sistema: <3ms",
+                    "La plataforma identifica ID, nombre, estado en línea/fuera de línea en tiempo real",
+                    "Conexión a Internet a plataforma IoT, visualización de estado de audio en tiempo real, control en nube de funciones de audio (escenas, enrutamiento de matriz, volumen, silencio, etc.)",
+                    "Acceso a plataforma de gestión IoT para gestión visual remota"
+                ], 
+                desc: "Terminal de computación inteligente todo-en-uno que integra procesamiento de audio, matriz de video, secuenciación de alimentación, control central, DSP y acceso a plataforma IoT, compatible con video 4K y gestión visual remota.",
+                images: [] 
+            },
+            { 
+                id: 19, 
+                name: "Micrófono de Conferencia (Array de Doble Micrófono/Diafragma Grande/48V Phantom)", 
+                params: [
+                    "Cápsula de condensador de diafragma grande Φ72mm con oro puro, voz clara y suave, larga distancia de captación, bajo ruido, alta fidelidad",
+                    "Base: diámetro 240mm, altura 60mm (opcional 250mm/70mm)",
+                    "Estructura de array de doble micrófono, 2 salidas independientes",
+                    "Cabezal giratorio ≥90° arriba/abajo; cuello de ganso ajustable en altura y ángulo",
+                    "Transductor: condensador ECM; Directividad: Cardioide",
+                    "Respuesta de frecuencia: 45Hz-16KHz; Impedancia de salida: ≤2KΩ",
+                    "Sensibilidad: -41dB±2dB; Salida: XLR balanceada de doble línea",
+                    "Alimentación: 48V; Distancia de captación de referencia: 10-40cm",
+                    "Altura ajustable: hasta 1.8m",
+                    "Adecuado para conferencias, discursos, coros y otras ocasiones especiales"
+                ], 
+                desc: "Cápsula de diafragma grande y diseño de array de doble micrófono, voz clara y suave, alta fidelidad, adecuado para conferencias premium, discursos y coros.",
+                images: [] 
+            }
         ],
         ru: [
             { id: 1, name: "AT-200 Адаптивный 2-в/2-вых Подавитель Обратной Связи", params: ["3-полосный Эквалайзер", "USB Порт для Подключения к ПК", "Интерфейс Управления RS-232"], desc: "Не требует ручной настройки, цифровая автоматическая адаптация к акустической среде для мощного подавления обратной связи.", images: ["/images/1-5/at200.jpg"] },
@@ -218,7 +490,97 @@
             { id: 12, name: "Интеллектуальный Вычислительный Центр", params: ["Обработка Аудио, Видео, Матрица, DSP, Управление, Секвенсор", "Воспроизведение, Запись и Видеоконференции", "Визуализированный Мониторинг Каналов"], desc: "Устройство «все-в-одном», объединяющее аудио, видео, матрицу, DSP, управление и секвенирование питания.", images: ["/images/1-5/dsp1010p.jpg"] },
             { id: 13, name: "Секвенсор Питания", params: ["Управление MCU для Точной Синхронизации", "Автоматический Выключатель 80A", "LED Индикация Напряжения", "Порты RS-232 и Phoenix", "6 Каналов 12V/1.2A DC + USB 5V", "Независимые Кнопки и Индикаторы для Каждого Выхода"], desc: "Профессиональное устройство для безопасного и упорядоченного включения оборудования.", images: ["/images/1-5/dsp3000d.jpg"] },
             { id: 14, name: "Цифровой Аудиопроцессор", params: ["10-канальный Аналоговый Вход/Выход", "AFC, AEC, ANS, AGC, PEQ, Задержка, Кроссовер, Матрица", "Удаленное Управление IoT", "До 16 Сцен"], desc: "Профессиональная DSP-обработка для превосходного качества звука в различных сценариях.", images: ["/images/1-5/dy14r.jpg"] },
-            { id: 15, name: "Хост Управления Оборудованием", params: ["Веб-Архитектура B/S", "Визуальная IoT Конфигурация", "Онлайн-Управление и Оповещения", "Многозонное Управление", "Интеграция с Видеонаблюдением"], desc: "Универсальная платформа для интеллектуальной эксплуатации оборудования.", images: ["/images/1-5/zk130k.jpg"] }
+            { id: 15, name: "Хост Управления Оборудованием", params: ["Веб-Архитектура B/S", "Визуальная IoT Конфигурация", "Онлайн-Управление и Оповещения", "Многозонное Управление", "Интеграция с Видеонаблюдением"], desc: "Универсальная платформа для интеллектуальной эксплуатации оборудования.", images: ["/images/1-5/zk130k.jpg"] },
+            { 
+                id: 16, 
+                name: "DSP Цифровой Усилитель (2×1050W/4Ω, IoT Удаленное Управление)", 
+                params: [
+                    "Доступ к IoT-платформе, удаленное управление standby/вкл/выкл/ mute/усиление по сети, мониторинг напряжения, температуры, тока, мощности и состояния в реальном времени",
+                    "Встроенный DSP-модуль, ПО для настройки звука, интеллектуальный сетевой мониторинг усилителя и DSP",
+                    "Автоматическая идентификация модели, изменение имени/номера устройства, обновление прошивки",
+                    "Защита: плавный пуск, короткое замыкание, перегрузка, DC, перегрев, перегрев трансформатора, дрейф DC и множественные защиты",
+                    "7-полосный параметрический EQ вход/выход, усиление -20дБ до 15дБ (шаг 0.1дБ), Q 0.404-28.852, режимы фильтра: EQ, high shelf, low shelf, all-pass 1-го порядка, all-pass 2-го порядка, с bypass/все-bypass/сброс",
+                    "Выходной ФНЧ/ФВЧ: 3 типа, 6дБ-48дБ регулируемый спад 8-го порядка",
+                    "Входные каналы: mute, усиление, шумовой гейт, задержка, фаза, кроссовер, EQ",
+                    "Выходные каналы: mute, усиление, задержка, фаза, кроссовер, EQ, лимитер",
+                    "25 пользовательских программ сохранения и вызова, блокировка/разблокировка параметров",
+                    "Номинальная мощность: 2×1050W/4Ω, мост 1×2100W/8Ω",
+                    "АЧХ: 20Гц～20кГц (±1дБ); КНИ ≤0.1%",
+                    "Переходное затухание ≥70дБ; разница усиления ≤1дБ; ОСШ (A-взвеш.) ≥100дБ",
+                    "Коэффициент демпфирования (8Ω 20Гц-200Гц) ≥250",
+                    "Диапазон напряжения: AC110-242V, 50Гц/60Гц",
+                    "Доступ к платформе управления IoT для удаленного визуального управления"
+                ], 
+                desc: "Профессиональный DSP цифровой усилитель с IoT удаленным управлением и мониторингом в реальном времени, множественные защиты и мощная обработка звука.",
+                images: [] 
+            },
+            { 
+                id: 17, 
+                name: "DSP Цифровой Усилитель (2×1800W/4Ω, Мощная IoT Версия)", 
+                params: [
+                    "Доступ к IoT-платформе, удаленное управление standby/вкл/выкл/mute/усиление по сети, мониторинг напряжения, температуры, тока, мощности и состояния в реальном времени",
+                    "Встроенный DSP-модуль, ПО для настройки звука, интеллектуальный сетевой мониторинг усилителя и DSP",
+                    "Автоматическая идентификация модели, изменение имени/номера устройства, обновление прошивки",
+                    "Защита: плавный пуск, короткое замыкание, перегрузка, DC, перегрев, перегрев трансформатора, дрейф DC и множественные защиты",
+                    "7-полосный параметрический EQ вход/выход, усиление -20дБ до 15дБ (шаг 0.1дБ), Q 0.404-28.852, режимы фильтра: EQ, high shelf, low shelf, all-pass 1-го порядка, all-pass 2-го порядка, с bypass/все-bypass/сброс",
+                    "Выходной ФНЧ/ФВЧ: 3 типа, 6дБ-48дБ регулируемый спад 8-го порядка",
+                    "Входные каналы: mute, усиление, шумовой гейт, задержка, фаза, кроссовер, EQ",
+                    "Выходные каналы: mute, усиление, задержка, фаза, кроссовер, EQ, лимитер",
+                    "25 пользовательских программ сохранения и вызова, блокировка/разблокировка параметров",
+                    "Номинальная мощность: 2×1800W/4Ω, мост 1×3600W/8Ω",
+                    "АЧХ: 20Гц～20кГц (±1дБ); КНИ ≤0.1%",
+                    "Переходное затухание ≥70дБ; разница усиления ≤1дБ; ОСШ (A-взвеш.) ≥100дБ",
+                    "Коэффициент демпфирования (8Ω 20Гц-200Гц) ≥250",
+                    "Диапазон напряжения: AC110-242V, 50Гц/60Гц",
+                    "Доступ к платформе управления IoT для удаленного визуального управления"
+                ], 
+                desc: "Мощный DSP цифровой усилитель с IoT удаленным управлением и мониторингом в реальном времени, комплексная защита и мощная обработка звука.",
+                images: [] 
+            },
+            { 
+                id: 18, 
+                name: "Интеллектуальный Вычислительный Терминал (8-канальный Секвенсор + 4K Видеоматрица + DSP)", 
+                params: [
+                    "1×485, 5×RS232, 1×Ethernet, 1×USB; 8 трехконтактных розеток питания",
+                    "8 аналоговых входов, 8 аналоговых выходов; 4 входа HDMI, 2 выхода HDMI",
+                    "Одновременная передача аудио и видео, видео до 4K, переключение с мобильного/планшета/ПК или на устройстве",
+                    "LED статуса 8-канального секвенсора, LED статуса видеоматрицы; мастер-кнопка питания 8 каналов, кнопки переключения матрицы 4×2",
+                    "Секвенсор питания с независимым редактированием вкл/выкл",
+                    "Интегрирует модули обработки аудио, обработки видео, аудиовидеоматрицы, DSP, центрального управления и секвенсора",
+                    "Поддержка воспроизведения музыки, записи и программных видеоконференций",
+                    "Визуальный интерфейс для мониторинга I/O в реальном времени и визуального программирования",
+                    "Управление с мобильного/планшета аудиовидео и системами окружения, мониторинг состояния сигнала в реальном времени",
+                    "Сетевое объединение нескольких устройств, управление несколькими устройствами одной программой в локальной сети",
+                    "Встроенный центральный процессор управления с графическими компонентами для матрицы, проектора, экрана, освещения, штор, питания и сторонних устройств",
+                    "Входное усиление: 0/6/12/18/24/30/36/42/48дБ; Фантомное питание: +48В",
+                    "АЧХ: (20~20кГц) ±0.5дБ; Макс. уровень: +18дБu",
+                    "Динамический диапазон входа: ≥110дБ; Динамический диапазон выхода: ≥112дБ",
+                    "Задержка системы: <3мс",
+                    "Платформа идентифицирует ID, имя, статус онлайн/офлайн в реальном времени",
+                    "Подключение к интернету к IoT-платформе, отображение состояния аудио в реальном времени, облачное управление аудиофункциями (сцены, маршрутизация матрицы, громкость, mute и т.д.)",
+                    "Доступ к платформе управления IoT для удаленного визуального управления"
+                ], 
+                desc: "Интеллектуальный вычислительный терминал «все-в-одном», объединяющий обработку аудио, видеоматрицу, секвенсор питания, центральное управление, DSP и доступ к IoT-платформе, поддержка 4K видео и удаленное визуальное управление.",
+                images: [] 
+            },
+            { 
+                id: 19, 
+                name: "Конференц-Микрофон (Двойная Мик. Матрица/Большая Диафрагма/48V Фантом)", 
+                params: [
+                    "Конденсаторный капсюль с большой диафрагмой Φ72мм с напылением чистого золота, чистый мягкий голос, большая дальность захвата, низкий шум, высокая точность",
+                    "Основание: диаметр 240мм, высота 60мм (опционально 250мм/70мм)",
+                    "Матричная структура из двух микрофонов, 2 независимых выхода",
+                    "Головка вращается ≥90° вверх/вниз; гусиная шея регулируется по высоте и углу",
+                    "Преобразователь: конденсаторный ECM; Направленность: Кардиоида",
+                    "АЧХ: 45Гц-16КГц; Выходное сопротивление: ≤2кОм",
+                    "Чувствительность: -41дБ±2дБ; Выход: XLR балансный двухлинейный",
+                    "Питание: 48В; Эталонная дистанция захвата: 10-40см",
+                    "Регулируемая высота: до 1.8м",
+                    "Подходит для конференций, выступлений, хоров и других специальных мероприятий"
+                ], 
+                desc: "Капсюль с большой диафрагмой и матричный дизайн из двух микрофонов, чистый мягкий голос, высокая точность, подходит для премиальных конференций, выступлений и хоров.",
+                images: [] 
+            }
         ]
     };
 
@@ -245,12 +607,26 @@
             var wrapper = document.createElement('div');
             wrapper.className = 'slider-wrapper';
 
-            product.images.forEach(function(img) {
-                var item = document.createElement('div');
-                item.className = 'slider-item';
-                item.style.backgroundImage = 'url(' + encodeURI(img) + ')';
-                wrapper.appendChild(item);
-            });
+            if (product.images.length === 0) {
+                var placeholder = document.createElement('div');
+                placeholder.className = 'slider-item';
+                placeholder.style.backgroundImage = 'none';
+                placeholder.style.backgroundColor = '#f0f2f5';
+                placeholder.style.display = 'flex';
+                placeholder.style.alignItems = 'center';
+                placeholder.style.justifyContent = 'center';
+                placeholder.style.color = '#999';
+                placeholder.style.fontSize = '0.9rem';
+                placeholder.textContent = '图片待添加';
+                wrapper.appendChild(placeholder);
+            } else {
+                product.images.forEach(function(img) {
+                    var item = document.createElement('div');
+                    item.className = 'slider-item';
+                    item.style.backgroundImage = 'url(' + encodeURI(img) + ')';
+                    wrapper.appendChild(item);
+                });
+            }
 
             slider.appendChild(wrapper);
 
@@ -266,12 +642,13 @@
 
             var indicators = document.createElement('div');
             indicators.className = 'slider-indicators';
-            product.images.forEach(function(img, idx) {
+            var imgCount = product.images.length > 0 ? product.images.length : 1;
+            for (var i = 0; i < imgCount; i++) {
                 var dot = document.createElement('span');
-                dot.className = 'indicator-dot' + (idx === 0 ? ' active' : '');
-                dot.dataset.index = idx;
+                dot.className = 'indicator-dot' + (i === 0 ? ' active' : '');
+                dot.dataset.index = i;
                 indicators.appendChild(dot);
-            });
+            }
             slider.appendChild(indicators);
 
             var info = document.createElement('div');
@@ -396,3 +773,4 @@
 </script>
 </body>
 </html>
+```
