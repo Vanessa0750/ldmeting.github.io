@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -6,19 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- ===== SEO 基础标签 ===== -->
-    <link rel="canonical" href="https://www.ldmeting.com/products-system.html" />
-    <meta name="description" content="LDMETING 专业会议系统系列，包含无线讨论会议系统、视像跟踪会议系统、表决会议系统、有线矩阵会议系统及物联网管控平台等，适用于政企高端会议场景。" />
-    <meta name="keywords" content="会议系统,无线会议系统,视像跟踪会议系统,表决会议系统,有线会议系统,物联网会议系统,LDMETING" />
+    <link rel="canonical" href="https://www.ldmeting.com/products-peripheral%20devices.html" />
+    <meta name="description" content="LDMETING 专业音频周边设备，包含反馈抑制器、音箱处理器、电源时序器、天线放大器、调音台等，为会议系统提供完整配套解决方案。" />
+    <meta name="keywords" content="反馈抑制器,音箱处理器,电源时序器,天线放大器,调音台,音频周边设备,LDMETING" />
     <meta name="google-site-verification" content="iPeL4d5MSvNHtI0my8gCsQvVTQ1eyYuKUrq1rhNLzIA" />
 
     <!-- ===== 多语言 hreflang ===== -->
-    <link rel="alternate" hreflang="zh" href="https://www.ldmeting.com/products-system.html" />
-    <link rel="alternate" hreflang="en" href="https://www.ldmeting.com/en/products-system.html" />
-    <link rel="alternate" hreflang="es" href="https://www.ldmeting.com/es/products-system.html" />
-    <link rel="alternate" hreflang="ru" href="https://www.ldmeting.com/ru/products-system.html" />
-    <link rel="alternate" hreflang="x-default" href="https://www.ldmeting.com/products-system.html" />
+    <link rel="alternate" hreflang="zh" href="https://www.ldmeting.com/products-peripheral%20devices.html" />
+    <link rel="alternate" hreflang="en" href="https://www.ldmeting.com/en/products-peripheral%20devices.html" />
+    <link rel="alternate" hreflang="es" href="https://www.ldmeting.com/es/products-peripheral%20devices.html" />
+    <link rel="alternate" hreflang="ru" href="https://www.ldmeting.com/ru/products-peripheral%20devices.html" />
+    <link rel="alternate" hreflang="x-default" href="https://www.ldmeting.com/products-peripheral%20devices.html" />
 
-    <title>会议系统系列 - LDMETING 专业会议系统</title>
+    <title>周边设备系列 - LDMETING 专业音频周边设备</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft Yahei", "PingFang SC", sans-serif; }
         body { background-color: #f5f7fa; color: #333; line-height: 1.6; }
@@ -58,10 +57,15 @@
         .indicator-dot.active { background-color: #3498db; }
         .product-info { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; }
         .product-info h3 { color: #2c3e50; margin-bottom: 0.8rem; font-size: 1.05rem; flex-shrink: 0; }
-        .product-params { font-size: 0.9rem; color: #666; flex: 1; }
+        .product-params { font-size: 0.9rem; color: #666; flex: 1; display: flex; flex-direction: column; }
         .product-params p { margin-bottom: 4px; padding-left: 1.2rem; position: relative; }
         .product-params p::before { content: "•"; position: absolute; left: 0; color: #3498db; }
-        .product-desc { margin-top: 0.5rem; color: #555; font-size: 0.95rem; padding-top: 0.5rem; border-top: 1px solid #eee; }
+        .product-desc { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; transition: all 0.3s ease; margin-top: 8px; }
+        .product-desc p { padding-left: 1.2rem; position: relative; }
+        .product-desc p::before { content: "•"; position: absolute; left: 0; color: #3498db; }
+        .product-desc.expanded { -webkit-line-clamp: unset; display: block; }
+        .desc-toggle { color: #3498db; cursor: pointer; font-size: 0.85rem; margin-top: 0.6rem; display: inline-block; background: none; border: none; padding: 0; font-family: inherit; align-self: flex-start; flex-shrink: 0; }
+        .desc-toggle:hover { color: #2c7ab1; text-decoration: underline; }
         footer { background-color: #1a252f; color: white; text-align: center; padding: 2rem 5%; margin-top: 3rem; }
         .back-to-top { position: fixed; bottom: 30px; right: 30px; background-color: #3498db; color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 10px rgba(0,0,0,0.2); transition: opacity 0.3s, transform 0.3s; opacity: 0; visibility: hidden; z-index: 99; font-size: 1.2rem; border: none; }
         .back-to-top.show { opacity: 1; visibility: visible; }
@@ -93,13 +97,13 @@
             <a href="/#articles" data-key="nav_articles">企业资讯</a>
             <a href="/#contact" data-key="nav_contact">联系方式</a>
             <div class="lang-switcher">
-                <a href="/products-system.html" data-lang="zh" class="active">中文</a>
+                <a href="/products-peripheral%20devices.html" data-lang="zh" class="active">中文</a>
                 <span class="sep">|</span>
-                <a href="/en/products-system.html" data-lang="en">English</a>
+                <a href="/en/products-peripheral%20devices.html" data-lang="en">English</a>
                 <span class="sep">|</span>
-                <a href="/es/products-system.html" data-lang="es">Español</a>
+                <a href="/es/products-peripheral%20devices.html" data-lang="es">Español</a>
                 <span class="sep">|</span>
-                <a href="/ru/products-system.html" data-lang="ru">Русский</a>
+                <a href="/ru/products-peripheral%20devices.html" data-lang="ru">Русский</a>
             </div>
         </nav>
         <div class="menu-toggle" aria-label="切换菜单">☰</div>
@@ -111,11 +115,11 @@
     <span>></span>
     <a href="/#products" data-key="bread_products">产品中心</a>
     <span>></span>
-    <span data-key="bread_current">会议系统系列</span>
+    <span data-key="bread_current">周边设备系列</span>
 </div>
 
 <section>
-    <h2 class="section-title" data-key="page_title">会议系统系列</h2>
+    <h2 class="section-title" data-key="page_title">周边设备系列</h2>
     <div class="product-grid" id="productGrid"></div>
 </section>
 
@@ -149,96 +153,80 @@
 
     var productData = {
         zh: [
-            { id: 1, name: "BM-3000M无线纯讨论会议系统", params: ["接收有效距离60米", "支持无限支无线会议单元", "单元带有自动关闭功能"], desc: "本系统操作简便、免工程布线、经济实用，是会议工程的首选。", images: ["/images/bm3000m-x/bm3000-1.jpg","/images/bm3000m-x/bm3000-8.jpg","/images/bm3000m-x/bm3000-7.jpg","/images/bm3000m-x/bm3000-6.jpg","/images/bm3000m-x/bm3000-11.jpg","/images/bm3000m-x/bm3000-10.jpg","/images/bm3000m-x/bm3000-9.jpg","/images/bm3000m-x/bm3000-2.jpg","/images/bm3000m-x/bm3000-5.jpg","/images/bm3000m-x/bm3000-4.jpg","/images/bm3000m-x/bm3000-3.jpg"] },
-            { id: 2, name: "BM-3800M无线视像跟踪会议系统", params: ["接收有效距离60米", "支持无限支无线会议单元", "单元带有自动关闭功能"], desc: "本系统操作简便、免工程布线、经济实用，是会议工程的首选。", images: ["/images/bm3800m-x/bm3800m-1.jpg","/images/bm3000m-x/bm3000-8.jpg","/images/bm3000m-x/bm3000-7.jpg","/images/bm3000m-x/bm3000-6.jpg","/images/bm3000m-x/bm3000-11.jpg","/images/bm3000m-x/bm3000-10.jpg","/images/bm3000m-x/bm3000-9.jpg","/images/bm3000m-x/bm3000-2.jpg","/images/bm3000m-x/bm3000-5.jpg","/images/bm3000m-x/bm3000-4.jpg","/images/bm3000m-x/bm3000-3.jpg"] },
-            { id: 3, name: "BM-8800M无线表决视像讨论会议系统", params: ["控制信号可延长100米内", "签到、表决、纸笔茶水服务", "六通道、EQ调节、PC端"], desc: "含分体式无源天线，彻底解决复杂环境信号问题。", images: ["/images/bm8800m-x/bm8800-1.jpg","/images/bm8800m-x/bm8800-2.jpg","/images/bm8800m-x/bm8800-3.jpg","/images/bm8800m-x/bm8800-4.jpg","/images/bm8800m-x/bm8800-5.jpg","/images/bm8800m-x/bm8800-6.jpg"] },
-            { id: 4, name: "HD-G60M有线四进二出视像跟踪矩阵会议系统", params: ["CAN双工总线设计", "四进二出无缝式秒切换视频矩阵功能", "高强度钢化玻璃盖板显示菜单"], desc: "系统主机集会议讨论，视像矩阵自动跟踪，网线及八芯传输功能于一体。", images: ["/images/hdg60m-x/g60-1.jpg","/images/hdg60m-x/g60-2.jpg","/images/hdg60m-x/g60-3.jpg","/images/hdg60m-x/g60-4.jpg","/images/hdg60m-x/g60-5.jpg","/images/hdg60m-x/g60-6.jpg","/images/hdg60m-x/g60-7.jpg","/images/hdg60m-x/g60-8.jpg","/images/hdg60m-x/g60-9.jpg","/images/hdg60m-x/g60-10.jpg","/images/hdg60m-x/g60-11.jpg","/images/hdg60m-x/g60-12.jpg","/images/hdg60m-x/g60-13.jpg"] },
-            { id: 5, name: "HD-G80M有线表决视像讨论会议系统", params: ["全视角IPS电容触摸屏", "申请茶水、纸、笔、服务人员等服务", "网络化协作管理"], desc: "支持电脑联机操控多种功能，全自动电源、广播分区管理。", images: ["/images/hdg80m-x/g80-1.jpg","/images/hdg80m-x/g80-2.jpg","/images/hdg80m-x/g80-3.jpg","/images/hdg80m-x/g80-4.jpg","/images/hdg80m-x/g80-5.jpg","/images/hdg80m-x/g80-6.jpg"] },
-            { 
-                id: 6, 
-                name: "物联网会议管控平台 & 大膜拾音阵列会议麦克风", 
-                params: [
-                    "平台：内置声光电视讯设备物联管控，异常告警及实时架构链路图，B/S架构可视化编程",
-                    "平台：智能电源管理（顺序/逆序/自由顺序、三相平衡监测、阈值告警）",
-                    "平台：自定义场景（手动/自动/条件触发），场景日志追溯，智能拓扑图",
-                    "拾音：拾音头上下≥90°旋转，话筒杆高低与角度可调",
-                    "拾音：Φ72mm纯金镀膜电容大膜拾音头，双咪阵列式拾音，2路单独输出",
-                    "拾音：ECM电容式，心形指向，45Hz-16KHz，灵敏度-41dB±2dB，48V供电"
-                ], 
-                desc: "物联网管控平台与专业大膜拾音阵列麦克风组合，实现设备平台化管控与高保真拾音一体化解决方案。",
-                images: ["images/hs261214/微信图片_20261211154113_13_1356.png", "images/hs261214/微信图片_20261211154128_14_1356.png"] 
-            }
+            { id: 1, name: "AT-200自适应两进两出反馈抑制器", params: ["3段EQ高中低音调节", "USB端口可连接电脑软件", "232中控接口，可连接中控"], desc: "无须调试，数字自动适应声学环境强力抑制啸叫。", images: ["/images/1-5/at200.jpg"] },
+            { id: 2, name: "CTF系列反馈抑制器", params: ["多通道连接传输", "有效滤除房间混响", "回音抵消和消除混响的算法"], desc: "内置晶体振荡，软件算法，稳定性能好，受温度和外界干扰小。", images: ["/images/1-5/ctf2400.jpg", "/images/1-5/ctf2120.jpg", "/images/1-5/ctf1000.jpg"] },
+            { id: 3, name: "DS系列音箱处理器", params: ["96KHz采样频率", "32-bit DSP处理器", "24-bit A/D及D/A转换"], desc: "多接口远控，可联250台，带均衡滤波延时，面板/PC双控带锁存。", images: ["/images/1-5/2j4.jpg", "/images/1-5/2j6.jpg", "/images/1-5/4j6.jpg", "/images/1-5/4j8.jpg"] },
+            { id: 4, name: "G系列8+2电源时序器", params: ["30A最大输入电流", "总输出功率8000W", "每一路开关间隔时间1秒"], desc: "适用范围:娱乐KTV、酒吧、会议工程系列 (可带3~4台1000W~1500W功放)。", images: ["/images/1-5/g508.jpg", "/images/1-5/g208-1.jpg", "/images/1-5/g208-2.jpg"] },
+            { id: 5, name: "RS系列209 16A电源时序器", params: ["输出继电器触点电流：30A 277VAC", "短路过流保护断路", "RS-232串口智能控制端口", "总容量：220V,45A,8路输出插座单路最大输出电流16A"], desc: "专业级电源时序管理，稳定可靠，适用于专业音频工程。", images: ["/images/1-5/rs209.jpg"] },
+            { id: 6, name: "多通道调音台", params: ["多通道多款式选择", "DSP效果+MP3+蓝牙+USB录音", "XLR平衡输入话放噪声极低"], desc: "适用全球供电电压功率30瓦；使用灵活。具有无噪声、瞬间反应好、电耗低的特性。", images: ["/images/1-5/t2.jpg", "/images/1-5/t3.jpg", "/images/1-5/t4.jpg"] },
+            { id: 7, name: "TF-1100十路天线放大器", params: ["天载波频率范围470-940MHz", "外置12V5A开关电源", "独立增益调节补偿不同级别的信号损失"], desc: "产品使用低噪声高品质元件保持清晰的信号并保障放大射频信号后的最低失真度。", images: ["/images/1-5/tf1100-1.jpg", "/images/1-5/tf1100-2.jpg"] },
+            { id: 8, name: "TF-HT04无线系统专用天线放大器", params: ["射频频率范围470-700MHz", "远程天线延长无线系统有效工作距离", "补偿传输/分配损耗，提升接收灵敏度与稳定性"], desc: "产品使用低噪声高品质元件保持清晰的信号并保障放大射频信号后的最低失真度。", images: ["/images/1-5/tf04-1.jpg", "/images/1-5/tf04-2.jpg"] },
+            { id: 9, name: "TF系列四路天线放大器", params: ["天载波频率范围470-940MHz", "外置12V5A开关电源"], desc: "产品使用低噪声高品质元件保持清晰的信号并保障放大射频信号后的最低失真度。", images: ["/images/1-5/tf800.jpg", "/images/1-5/tf890.jpg", "/images/1-5/tf960.jpg"] },
+            { id: 10, name: "无线监听", params: ["远距离高频天线传输", "兼容各种声卡", "一主发射器无上限配置接收器"], desc: "UHF高频无线保真传输，低延迟强连接，抗干扰稳如有线，高输出更迅捷。", images: ["/images/1-5/jt1.jpg"] },
+            { id: 11, name: "柜式多通道调音台", params: ["多通道多款式选择", "DSP效果+MP3+蓝牙+USB录音", "XLR平衡输入话放噪声极低"], desc: "适用全球供电电压功率30瓦；使用灵活。具有无噪声、瞬间反应好、电耗低的特性。", images: ["/images/1-5/t1.jpg", "/images/1-5/t1-1.jpg"] },
+            { id: 12, name: "智慧运算中心", params: ["音频处理模块、视频处理模块、音视频矩阵模块、DSP数字信号处理模块、中控功能模块和时序器功能模块", "支持音乐播放、录制和软视频会议", "通过可视化界面监测输入输出通道实时状态"], desc: "集音频、视频、矩阵、DSP、中控、时序器六大功能于一体的一站式智能会议核心设备。", images: ["/images/1-5/dsp1010p.jpg"] },
+            { id: 13, name: "电源时序器", params: ["采用MCU控制，使时序时间更准确", "采用80A空气开关提供过流保护", "LED数码管电源电压指示", "RS232串口控制、凤凰控制口", "提供6路直流12V/1.2A输出、1路USB接口的DC5V输出", "每路交流输出电源带独立控制按键和LED指示灯"], desc: "专业级电源时序管理设备，保障系统设备安全有序启动。", images: ["/images/1-5/dsp3000d.jpg"] },
+            { id: 14, name: "数字音频处理器", params: ["10路模拟信号输入/输出", "支持AFC、AEC、ANS、AGC、PEQ、延时、分频、矩阵等功能", "支持物联网平台远程管控", "支持场景预设，最大16组场景"], desc: "专业级DSP数字音频处理，为各类会议场景提供卓越的音质优化。", images: ["/images/1-5/dy14r.jpg"] },
+            { id: 15, name: "设备管控主机", params: ["B/S网页架构，统一设备统筹管理", "物联网可视化搭建，拖拽式组网布局", "设备在线管控、故障自动提醒", "多区域划分，精细化权限管理", "兼容视频监控接入，环境传感联动"], desc: "一站式设备管控平台，实现全场景智能化运维管理。", images: ["/images/1-5/zk130k.jpg"] }
         ],
         en: [
-            { id: 1, name: "BM-3000M Wireless Pure Discussion Conference System", params: ["Receiving Range up to 60m", "Supports Unlimited Wireless Units", "Auto Power-Off Function"], desc: "Easy to operate, no cabling required, cost-effective, ideal for conference projects.", images: ["/images/bm3000m-x/bm3000-1.jpg","/images/bm3000m-x/bm3000-8.jpg","/images/bm3000m-x/bm3000-7.jpg","/images/bm3000m-x/bm3000-6.jpg","/images/bm3000m-x/bm3000-11.jpg","/images/bm3000m-x/bm3000-10.jpg","/images/bm3000m-x/bm3000-9.jpg","/images/bm3000m-x/bm3000-2.jpg","/images/bm3000m-x/bm3000-5.jpg","/images/bm3000m-x/bm3000-4.jpg","/images/bm3000m-x/bm3000-3.jpg"] },
-            { id: 2, name: "BM-3800M Wireless Video Tracking Conference System", params: ["Receiving Range up to 60m", "Supports Unlimited Wireless Units", "Auto Power-Off Function"], desc: "Easy to operate, no cabling required, cost-effective, ideal for conference projects.", images: ["/images/bm3800m-x/bm3800m-1.jpg","/images/bm3000m-x/bm3000-8.jpg","/images/bm3000m-x/bm3000-7.jpg","/images/bm3000m-x/bm3000-6.jpg","/images/bm3000m-x/bm3000-11.jpg","/images/bm3000m-x/bm3000-10.jpg","/images/bm3000m-x/bm3000-9.jpg","/images/bm3000m-x/bm3000-2.jpg","/images/bm3000m-x/bm3000-5.jpg","/images/bm3000m-x/bm3000-4.jpg","/images/bm3000m-x/bm3000-3.jpg"] },
-            { id: 3, name: "BM-8800M Wireless Voting & Video Conference System", params: ["Control Signal Extends up to 100m", "Check-in, Voting, Service Requests", "6 Channels, EQ Adjustment, PC Control"], desc: "Includes detachable passive antennas, solving signal issues in complex environments.", images: ["/images/bm8800m-x/bm8800-1.jpg","/images/bm8800m-x/bm8800-2.jpg","/images/bm8800m-x/bm8800-3.jpg","/images/bm8800m-x/bm8800-4.jpg","/images/bm8800m-x/bm8800-5.jpg","/images/bm8800m-x/bm8800-6.jpg"] },
-            { id: 4, name: "HD-G60M Wired 4-in/2-out Matrix Conference System", params: ["CAN Duplex Bus Design", "Seamless 4-in/2-out Video Matrix Switching", "Tempered Glass Display Panel"], desc: "Integrates discussion, auto-tracking matrix, and Cat5/8-pin transmission.", images: ["/images/hdg60m-x/g60-1.jpg","/images/hdg60m-x/g60-2.jpg","/images/hdg60m-x/g60-3.jpg","/images/hdg60m-x/g60-4.jpg","/images/hdg60m-x/g60-5.jpg","/images/hdg60m-x/g60-6.jpg","/images/hdg60m-x/g60-7.jpg","/images/hdg60m-x/g60-8.jpg","/images/hdg60m-x/g60-9.jpg","/images/hdg60m-x/g60-10.jpg","/images/hdg60m-x/g60-11.jpg","/images/hdg60m-x/g60-12.jpg","/images/hdg60m-x/g60-13.jpg"] },
-            { id: 5, name: "HD-G80M Wired Voting & Video Conference System", params: ["IPS Capacitive Touchscreen", "Service Requests (Tea, Paper, Pen, etc.)", "Networked Collaboration Management"], desc: "Supports PC control, automatic power management, and zoning.", images: ["/images/hdg80m-x/g80-1.jpg","/images/hdg80m-x/g80-2.jpg","/images/hdg80m-x/g80-3.jpg","/images/hdg80m-x/g80-4.jpg","/images/hdg80m-x/g80-5.jpg","/images/hdg80m-x/g80-6.jpg"] },
-            { 
-                id: 6, 
-                name: "IoT Conference Management Platform & Large Diaphragm Array Microphone", 
-                params: [
-                    "Platform: Built-in IoT control for audio/light/electric/video/comm devices, alarms & real-time architecture diagram, B/S visual programming",
-                    "Platform: Smart power management (sequential/reverse/free order, three-phase monitoring, threshold alarms)",
-                    "Platform: Custom scenarios (manual/auto/conditional), traceable logs, smart topology",
-                    "Mic: Pickup head rotates ≥90° up/down; gooseneck height & angle adjustable",
-                    "Mic: Φ72mm pure gold-sputtered condenser large diaphragm, dual-mic array, 2 separate outputs",
-                    "Mic: ECM condenser, cardioid, 45Hz-16KHz, sensitivity -41dB±2dB, 48V"
-                ], 
-                desc: "IoT management platform combined with professional large diaphragm array microphone, delivering unified device management and high-fidelity pickup.",
-                images: ["images/hs261214/微信图片_20261211154113_13_1356.png", "images/hs261214/微信图片_20261211154128_14_1356.png"] 
-            }
+            { id: 1, name: "AT-200 Adaptive 2-in/2-out Feedback Suppressor", params: ["3-band EQ (Bass/Mid/Treble)", "USB Port for PC Software Connection", "RS-232 Control Interface"], desc: "No need for manual tuning, digital automatic adaptation to acoustic environment for powerful feedback suppression.", images: ["/images/1-5/at200.jpg"] },
+            { id: 2, name: "CTF Series Feedback Suppressor", params: ["Multi-channel Connection & Transmission", "Effective Room Reverberation Filtering", "Echo Cancellation & Reverb Reduction Algorithm"], desc: "Built-in crystal oscillator with software algorithm for stable performance, resistant to temperature and external interference.", images: ["/images/1-5/ctf2400.jpg", "/images/1-5/ctf2120.jpg", "/images/1-5/ctf1000.jpg"] },
+            { id: 3, name: "DS Series Speaker Processor", params: ["96kHz Sampling Frequency", "32-bit DSP Processor", "24-bit A/D & D/A Conversion"], desc: "Multi-interface remote control, supports up to 250 units, with EQ, filtering, delay, and panel/PC dual control with latch.", images: ["/images/1-5/2j4.jpg", "/images/1-5/2j6.jpg", "/images/1-5/4j6.jpg", "/images/1-5/4j8.jpg"] },
+            { id: 4, name: "G Series 8+2 Power Sequencer", params: ["30A Max Input Current", "8000W Total Output Power", "1-Second Interval Between Each Channel"], desc: "Applications: KTV, Bars, Conference Projects (can power 3-4 units of 1000W-1500W amplifiers).", images: ["/images/1-5/g508.jpg", "/images/1-5/g208-1.jpg", "/images/1-5/g208-2.jpg"] },
+            { id: 5, name: "RS Series 209 16A Power Sequencer", params: ["Output Relay Contact: 30A 277VAC", "Short Circuit & Overcurrent Protection", "RS-232 Smart Control Port", "Total Capacity: 220V,45A, 8 Outputs (16A Max per Channel)"], desc: "Professional power sequencing for stable and reliable audio system operation.", images: ["/images/1-5/rs209.jpg"] },
+            { id: 6, name: "Multi-channel Mixing Console", params: ["Multiple Channels & Models Available", "DSP Effects + MP3 + Bluetooth + USB Recording", "Ultra-low Noise XLR Balanced Input Preamp"], desc: "Global power supply compatibility at 30W. Flexible, noise-free, fast response, and low power consumption.", images: ["/images/1-5/t2.jpg", "/images/1-5/t3.jpg", "/images/1-5/t4.jpg"] },
+            { id: 7, name: "TF-1100 10-Channel Antenna Amplifier", params: ["Carrier Frequency Range: 470-940MHz", "External 12V/5A Switching Power Supply", "Independent Gain Adjustment for Signal Loss Compensation"], desc: "Uses low-noise high-quality components to maintain clear signals with minimal distortion after RF amplification.", images: ["/images/1-5/tf1100-1.jpg", "/images/1-5/tf1100-2.jpg"] },
+            { id: 8, name: "TF-HT04 Dedicated Antenna Amplifier for Wireless Systems", params: ["RF Frequency Range: 470-700MHz", "Extends Working Range of Wireless Systems", "Compensates Transmission/Distribution Losses, Improves Sensitivity"], desc: "Uses low-noise high-quality components to maintain clear signals with minimal distortion.", images: ["/images/1-5/tf04-1.jpg", "/images/1-5/tf04-2.jpg"] },
+            { id: 9, name: "TF Series 4-Channel Antenna Amplifier", params: ["Carrier Frequency Range: 470-940MHz", "External 12V/5A Switching Power Supply"], desc: "Uses low-noise high-quality components for clean signal amplification with minimal distortion.", images: ["/images/1-5/tf800.jpg", "/images/1-5/tf890.jpg", "/images/1-5/tf960.jpg"] },
+            { id: 10, name: "Wireless Monitoring System", params: ["Long-distance High-frequency Antenna Transmission", "Compatible with Various Sound Cards", "1 Transmitter with Unlimited Receiver Configuration"], desc: "UHF high-fidelity wireless transmission, low latency, strong connection, stable anti-interference, and high output.", images: ["/images/1-5/jt1.jpg"] },
+            { id: 11, name: "Rack-mount Multi-channel Mixing Console", params: ["Multiple Channels & Models Available", "DSP Effects + MP3 + Bluetooth + USB Recording", "Ultra-low Noise XLR Balanced Input Preamp"], desc: "Global power supply compatibility at 30W. Flexible, noise-free, fast response, and low power consumption.", images: ["/images/1-5/t1.jpg", "/images/1-5/t1-1.jpg"] },
+            { id: 12, name: "Smart Computing Center", params: ["Audio Processing, Video Processing, Matrix Switching, DSP, Control System, Power Sequencer", "Music Playback, Recording & Video Conferencing", "Visualized Real-time Monitoring of I/O Channels"], desc: "All-in-one smart conference core device integrating audio, video, matrix, DSP, control, and power sequencing.", images: ["/images/1-5/dsp1010p.jpg"] },
+            { id: 13, name: "Power Sequencer", params: ["MCU Control for Accurate Timing", "80A Circuit Breaker for Overcurrent Protection", "LED Digital Voltage Display", "RS-232 & Phoenix Control Ports", "6-Channel 12V/1.2A DC Output + 1 USB 5V Output", "Independent Control Buttons & LED Indicators for Each Output"], desc: "Professional power sequencing device ensuring safe and orderly power-up of system equipment.", images: ["/images/1-5/dsp3000d.jpg"] },
+            { id: 14, name: "Digital Audio Processor", params: ["10-Channel Analog Input/Output", "AFC, AEC, ANS, AGC, PEQ, Delay, Crossover, Matrix", "IoT Platform Remote Management", "Scene Presets, Up to 16 Scenes"], desc: "Professional DSP audio processing delivering superior sound quality optimization for various conference scenarios.", images: ["/images/1-5/dy14r.jpg"] },
+            { id: 15, name: "Device Management & Control Host", params: ["B/S Web Architecture for Unified Management", "Visual IoT Configuration with Drag-and-drop", "Online Device Control & Auto Fault Alerts", "Multi-zone & Permission Management", "Video Surveillance & Environmental Sensor Integration"], desc: "All-in-one device management platform for intelligent operations across all scenarios.", images: ["/images/1-5/zk130k.jpg"] }
         ],
         es: [
-            { id: 1, name: "BM-3000M Sistema Inalámbrico de Conferencia y Discusión", params: ["Alcance de Recepción hasta 60m", "Soporta Unidades Inalámbricas Ilimitadas", "Apagado Automático"], desc: "Fácil de operar, sin cableado, rentable, ideal para proyectos de conferencias.", images: ["/images/bm3000m-x/bm3000-1.jpg","/images/bm3000m-x/bm3000-8.jpg","/images/bm3000m-x/bm3000-7.jpg","/images/bm3000m-x/bm3000-6.jpg","/images/bm3000m-x/bm3000-11.jpg","/images/bm3000m-x/bm3000-10.jpg","/images/bm3000m-x/bm3000-9.jpg","/images/bm3000m-x/bm3000-2.jpg","/images/bm3000m-x/bm3000-5.jpg","/images/bm3000m-x/bm3000-4.jpg","/images/bm3000m-x/bm3000-3.jpg"] },
-            { id: 2, name: "BM-3800M Sistema Inalámbrico con Seguimiento de Video", params: ["Alcance de Recepción hasta 60m", "Soporta Unidades Inalámbricas Ilimitadas", "Apagado Automático"], desc: "Fácil de operar, sin cableado, rentable, ideal para proyectos de conferencias.", images: ["/images/bm3800m-x/bm3800m-1.jpg","/images/bm3000m-x/bm3000-8.jpg","/images/bm3000m-x/bm3000-7.jpg","/images/bm3000m-x/bm3000-6.jpg","/images/bm3000m-x/bm3000-11.jpg","/images/bm3000m-x/bm3000-10.jpg","/images/bm3000m-x/bm3000-9.jpg","/images/bm3000m-x/bm3000-2.jpg","/images/bm3000m-x/bm3000-5.jpg","/images/bm3000m-x/bm3000-4.jpg","/images/bm3000m-x/bm3000-3.jpg"] },
-            { id: 3, name: "BM-8800M Sistema Inalámbrico de Votación y Video", params: ["Señal de Control hasta 100m", "Registro, Votación, Solicitud de Servicios", "6 Canales, EQ, Control por PC"], desc: "Incluye antenas pasivas desmontables, resuelve problemas de señal en entornos complejos.", images: ["/images/bm8800m-x/bm8800-1.jpg","/images/bm8800m-x/bm8800-2.jpg","/images/bm8800m-x/bm8800-3.jpg","/images/bm8800m-x/bm8800-4.jpg","/images/bm8800m-x/bm8800-5.jpg","/images/bm8800m-x/bm8800-6.jpg"] },
-            { id: 4, name: "HD-G60M Sistema de Matriz 4-entradas/2-salidas por Cable", params: ["Diseño de Bus Dúplex CAN", "Conmutación de Matriz de Video 4-in/2-out sin Interrupciones", "Panel de Vidrio Templado"], desc: "Integra discusión, matriz de seguimiento automático y transmisión por Cat5/8-pines.", images: ["/images/hdg60m-x/g60-1.jpg","/images/hdg60m-x/g60-2.jpg","/images/hdg60m-x/g60-3.jpg","/images/hdg60m-x/g60-4.jpg","/images/hdg60m-x/g60-5.jpg","/images/hdg60m-x/g60-6.jpg","/images/hdg60m-x/g60-7.jpg","/images/hdg60m-x/g60-8.jpg","/images/hdg60m-x/g60-9.jpg","/images/hdg60m-x/g60-10.jpg","/images/hdg60m-x/g60-11.jpg","/images/hdg60m-x/g60-12.jpg","/images/hdg60m-x/g60-13.jpg"] },
-            { id: 5, name: "HD-G80M Sistema de Votación y Video por Cable", params: ["Pantalla Táctil IPS Capacitiva", "Solicitud de Servicios (Té, Papel, etc.)", "Gestión Colaborativa en Red"], desc: "Admite control por PC, gestión automática de energía y zonificación.", images: ["/images/hdg80m-x/g80-1.jpg","/images/hdg80m-x/g80-2.jpg","/images/hdg80m-x/g80-3.jpg","/images/hdg80m-x/g80-4.jpg","/images/hdg80m-x/g80-5.jpg","/images/hdg80m-x/g80-6.jpg"] },
-            { 
-                id: 6, 
-                name: "Plataforma de Gestión IoT & Micrófono de Matriz de Diafragma Grande", 
-                params: [
-                    "Plataforma: Control IoT de dispositivos de audio/luz/electricidad/video/comunicación, alarmas y diagrama de arquitectura, programación visual B/S",
-                    "Plataforma: Gestión de energía inteligente (orden secuencial/inverso/libre, monitoreo trifásico, alarmas de umbral)",
-                    "Plataforma: Escenarios personalizados (manual/automático/condicional), registros trazables, topología inteligente",
-                    "Micrófono: Cabezal giratorio ≥90°; cuello ajustable en altura y ángulo",
-                    "Micrófono: Cápsula de condensador Φ72mm con oro puro, matriz doble, 2 salidas independientes",
-                    "Micrófono: ECM, cardioide, 45Hz-16KHz, sensibilidad -41dB±2dB, 48V"
-                ], 
-                desc: "Plataforma de gestión IoT combinada con micrófono profesional de matriz de diafragma grande, ofreciendo gestión unificada y captación de alta fidelidad.",
-                images: ["images/hs261214/微信图片_20261211154113_13_1356.png", "images/hs261214/微信图片_20261211154128_14_1356.png"] 
-            }
+            { id: 1, name: "AT-200 Supresor de Retroalimentación Adaptativo 2-in/2-out", params: ["Ecualizador de 3 bandas (Graves/Medios/Agudos)", "Puerto USB para Software PC", "Interfaz de Control RS-232"], desc: "Sin necesidad de ajuste manual, adaptación digital automática al entorno acústico para una potente supresión de retroalimentación.", images: ["/images/1-5/at200.jpg"] },
+            { id: 2, name: "Serie CTF Supresor de Retroalimentación", params: ["Transmisión Multicanal", "Filtrado Efectivo de Reverberación", "Algoritmo de Cancelación de Eco y Reducción de Reverberación"], desc: "Oscilador de cristal integrado con algoritmo de software para rendimiento estable y resistencia a interferencias externas.", images: ["/images/1-5/ctf2400.jpg", "/images/1-5/ctf2120.jpg", "/images/1-5/ctf1000.jpg"] },
+            { id: 3, name: "Serie DS Procesador de Altavoces", params: ["Frecuencia de Muestreo 96kHz", "Procesador DSP de 32 bits", "Conversión A/D y D/A de 24 bits"], desc: "Control remoto multi-interfaz, compatible hasta 250 unidades, con EQ, filtrado, retardo y control dual panel/PC con retención.", images: ["/images/1-5/2j4.jpg", "/images/1-5/2j6.jpg", "/images/1-5/4j6.jpg", "/images/1-5/4j8.jpg"] },
+            { id: 4, name: "Serie G Secuenciador de Alimentación 8+2", params: ["Corriente Máxima de Entrada 30A", "Potencia Total de Salida 8000W", "Intervalo de 1 Segundo entre Canales"], desc: "Aplicaciones: KTV, Bares, Proyectos de Conferencias (puede alimentar 3-4 amplificadores de 1000W-1500W).", images: ["/images/1-5/g508.jpg", "/images/1-5/g208-1.jpg", "/images/1-5/g208-2.jpg"] },
+            { id: 5, name: "Serie RS 209 Secuenciador de Alimentación 16A", params: ["Contacto Relé de Salida: 30A 277VAC", "Protección contra Cortocircuitos y Sobrecorriente", "Puerto de Control Inteligente RS-232", "Capacidad Total: 220V,45A, 8 Salidas (16A Máx. por Canal)"], desc: "Secuenciación de alimentación profesional para operación estable y confiable del sistema de audio.", images: ["/images/1-5/rs209.jpg"] },
+            { id: 6, name: "Mesa de Mezclas Multicanal", params: ["Múltiples Canales y Modelos", "Efectos DSP + MP3 + Bluetooth + Grabación USB", "Preamplificador de Entrada Balanceada XLR con Bajo Ruido"], desc: "Compatibilidad global de alimentación a 30W. Flexible, sin ruido, respuesta rápida y bajo consumo.", images: ["/images/1-5/t2.jpg", "/images/1-5/t3.jpg", "/images/1-5/t4.jpg"] },
+            { id: 7, name: "TF-1100 Amplificador de Antena de 10 Canales", params: ["Rango de Frecuencia Portadora: 470-940MHz", "Fuente de Alimentación Externa 12V/5A", "Ajuste de Ganancia Independiente"], desc: "Componentes de alta calidad y bajo ruido para señales claras con mínima distorsión.", images: ["/images/1-5/tf1100-1.jpg", "/images/1-5/tf1100-2.jpg"] },
+            { id: 8, name: "TF-HT04 Amplificador de Antena para Sistemas Inalámbricos", params: ["Rango de Frecuencia RF: 470-700MHz", "Extiende el Alcance de Sistemas Inalámbricos", "Compensa Pérdidas de Transmisión/Distribución"], desc: "Componentes de alta calidad y bajo ruido para señales claras con mínima distorsión.", images: ["/images/1-5/tf04-1.jpg", "/images/1-5/tf04-2.jpg"] },
+            { id: 9, name: "Serie TF Amplificador de Antena de 4 Canales", params: ["Rango de Frecuencia Portadora: 470-940MHz", "Fuente de Alimentación Externa 12V/5A"], desc: "Componentes de alta calidad y bajo ruido para amplificación de señal limpia.", images: ["/images/1-5/tf800.jpg", "/images/1-5/tf890.jpg", "/images/1-5/tf960.jpg"] },
+            { id: 10, name: "Sistema de Monitoreo Inalámbrico", params: ["Transmisión de Antena de Alta Frecuencia de Larga Distancia", "Compatible con Varias Tarjetas de Sonido", "1 Transmisor con Receptores Ilimitados"], desc: "Transmisión inalámbrica UHF de alta fidelidad, baja latencia, conexión fuerte y alta salida.", images: ["/images/1-5/jt1.jpg"] },
+            { id: 11, name: "Mesa de Mezclas Multicanal para Rack", params: ["Múltiples Canales y Modelos", "Efectos DSP + MP3 + Bluetooth + Grabación USB", "Preamplificador de Entrada Balanceada XLR con Bajo Ruido"], desc: "Compatibilidad global de alimentación a 30W. Flexible, sin ruido, respuesta rápida y bajo consumo.", images: ["/images/1-5/t1.jpg", "/images/1-5/t1-1.jpg"] },
+            { id: 12, name: "Centro de Computación Inteligente", params: ["Procesamiento de Audio, Video, Matriz, DSP, Control y Secuenciador", "Reproducción de Música, Grabación y Videoconferencia", "Monitoreo Visual en Tiempo Real de Canales I/O"], desc: "Dispositivo central todo-en-uno que integra audio, video, matriz, DSP, control y secuenciación de alimentación.", images: ["/images/1-5/dsp1010p.jpg"] },
+            { id: 13, name: "Secuenciador de Alimentación", params: ["Control MCU para Temporización Precisa", "Interruptor de 80A para Protección contra Sobrecorriente", "Pantalla Digital de Voltaje LED", "Puertos RS-232 y Phoenix", "Salida DC 12V/1.2A de 6 Canales + USB 5V", "Controles Independientes e Indicadores LED para cada Salida"], desc: "Dispositivo profesional de secuenciación de alimentación para encendido seguro y ordenado.", images: ["/images/1-5/dsp3000d.jpg"] },
+            { id: 14, name: "Procesador de Audio Digital", params: ["Entrada/Salida Analógica de 10 Canales", "AFC, AEC, ANS, AGC, PEQ, Retardo, Crossover, Matriz", "Gestión Remota IoT", "Presets de Escena, Hasta 16 Escenas"], desc: "Procesamiento DSP profesional para una calidad de sonido superior en diversos escenarios de conferencias.", images: ["/images/1-5/dy14r.jpg"] },
+            { id: 15, name: "Host de Gestión y Control de Dispositivos", params: ["Arquitectura Web B/S para Gestión Unificada", "Configuración IoT Visual con Arrastrar y Soltar", "Control en Línea y Alertas de Fallos", "Gestión de Zonas y Permisos", "Integración con Videovigilancia y Sensores Ambientales"], desc: "Plataforma integral de gestión de dispositivos para operaciones inteligentes en todos los escenarios.", images: ["/images/1-5/zk130k.jpg"] }
         ],
         ru: [
-            { id: 1, name: "BM-3000M Беспроводная Система для Обсуждений", params: ["Дальность Приема до 60м", "Поддерживает Неограниченное Количество Беспроводных Блоков", "Автоматическое Отключение"], desc: "Проста в управлении, не требует прокладки кабелей, экономична, идеальна для конференц-проектов.", images: ["/images/bm3000m-x/bm3000-1.jpg","/images/bm3000m-x/bm3000-8.jpg","/images/bm3000m-x/bm3000-7.jpg","/images/bm3000m-x/bm3000-6.jpg","/images/bm3000m-x/bm3000-11.jpg","/images/bm3000m-x/bm3000-10.jpg","/images/bm3000m-x/bm3000-9.jpg","/images/bm3000m-x/bm3000-2.jpg","/images/bm3000m-x/bm3000-5.jpg","/images/bm3000m-x/bm3000-4.jpg","/images/bm3000m-x/bm3000-3.jpg"] },
-            { id: 2, name: "BM-3800M Беспроводная Система с Видеослежением", params: ["Дальность Приема до 60м", "Поддерживает Неограниченное Количество Беспроводных Блоков", "Автоматическое Отключение"], desc: "Проста в управлении, не требует прокладки кабелей, экономична, идеальна для конференц-проектов.", images: ["/images/bm3800m-x/bm3800m-1.jpg","/images/bm3000m-x/bm3000-8.jpg","/images/bm3000m-x/bm3000-7.jpg","/images/bm3000m-x/bm3000-6.jpg","/images/bm3000m-x/bm3000-11.jpg","/images/bm3000m-x/bm3000-10.jpg","/images/bm3000m-x/bm3000-9.jpg","/images/bm3000m-x/bm3000-2.jpg","/images/bm3000m-x/bm3000-5.jpg","/images/bm3000m-x/bm3000-4.jpg","/images/bm3000m-x/bm3000-3.jpg"] },
-            { id: 3, name: "BM-8800M Беспроводная Система Голосования и Видео", params: ["Сигнал Управления до 100м", "Регистрация, Голосование, Запрос Услуг", "6 Каналов, EQ, Управление с ПК"], desc: "Включает съемные пассивные антенны, решает проблемы с сигналом в сложных условиях.", images: ["/images/bm8800m-x/bm8800-1.jpg","/images/bm8800m-x/bm8800-2.jpg","/images/bm8800m-x/bm8800-3.jpg","/images/bm8800m-x/bm8800-4.jpg","/images/bm8800m-x/bm8800-5.jpg","/images/bm8800m-x/bm8800-6.jpg"] },
-            { id: 4, name: "HD-G60M Проводная Матричная Система 4-вх/2-вых", params: ["CAN Дуплексная Шина", "Бесшовное Переключение Видеоматрицы 4-вх/2-вых", "Панель из Закаленного Стекла"], desc: "Объединяет обсуждение, автослежение и передачу по Cat5/8-контактам.", images: ["/images/hdg60m-x/g60-1.jpg","/images/hdg60m-x/g60-2.jpg","/images/hdg60m-x/g60-3.jpg","/images/hdg60m-x/g60-4.jpg","/images/hdg60m-x/g60-5.jpg","/images/hdg60m-x/g60-6.jpg","/images/hdg60m-x/g60-7.jpg","/images/hdg60m-x/g60-8.jpg","/images/hdg60m-x/g60-9.jpg","/images/hdg60m-x/g60-10.jpg","/images/hdg60m-x/g60-11.jpg","/images/hdg60m-x/g60-12.jpg","/images/hdg60m-x/g60-13.jpg"] },
-            { id: 5, name: "HD-G80M Проводная Система Голосования и Видео", params: ["IPS Емкостный Сенсорный Экран", "Запрос Услуг (Чай, Бумага, Ручка и т.д.)", "Сетевое Совместное Управление"], desc: "Поддерживает управление с ПК, автоматическое управление питанием и зонирование.", images: ["/images/hdg80m-x/g80-1.jpg","/images/hdg80m-x/g80-2.jpg","/images/hdg80m-x/g80-3.jpg","/images/hdg80m-x/g80-4.jpg","/images/hdg80m-x/g80-5.jpg","/images/hdg80m-x/g80-6.jpg"] },
-            { 
-                id: 6, 
-                name: "Платформа Управления IoT & Конференц-Микрофон с Матрицей Большой Диафрагмы", 
-                params: [
-                    "Платформа: Встроенное IoT-управление устройствами аудио/света/электричества/видео/связи, оповещения и схема архитектуры, визуальное программирование B/S",
-                    "Платформа: Умное управление питанием (последовательный/обратный/свободный порядок, трехфазный мониторинг, пороговые оповещения)",
-                    "Платформа: Пользовательские сценарии (ручной/автоматический/условный), отслеживаемые журналы, интеллектуальная топология",
-                    "Микрофон: Головка вращается ≥90°; гусиная шея регулируется по высоте и углу",
-                    "Микрофон: Конденсаторный капсюль Φ72мм с напылением золота, двойная матрица, 2 независимых выхода",
-                    "Микрофон: ECM, кардиоида, 45Гц-16КГц, чувствительность -41дБ±2дБ, 48В"
-                ], 
-                desc: "Платформа управления IoT в сочетании с профессиональным микрофоном с большой диафрагмой обеспечивает единое управление и высокоточный захват звука.",
-                images: ["images/hs261214/微信图片_20261211154113_13_1356.png", "images/hs261214/微信图片_20261211154128_14_1356.png"] 
-            }
+            { id: 1, name: "AT-200 Адаптивный 2-в/2-вых Подавитель Обратной Связи", params: ["3-полосный Эквалайзер", "USB Порт для Подключения к ПК", "Интерфейс Управления RS-232"], desc: "Не требует ручной настройки, цифровая автоматическая адаптация к акустической среде для мощного подавления обратной связи.", images: ["/images/1-5/at200.jpg"] },
+            { id: 2, name: "Серия CTF Подавитель Обратной Связи", params: ["Многоканальная Передача", "Эффективная Фильтрация Реверберации", "Алгоритм Подавления Эха"], desc: "Встроенный кристаллический генератор с программным алгоритмом для стабильной работы, устойчив к температуре и внешним помехам.", images: ["/images/1-5/ctf2400.jpg", "/images/1-5/ctf2120.jpg", "/images/1-5/ctf1000.jpg"] },
+            { id: 3, name: "Серия DS Процессор Акустических Систем", params: ["Частота Дискретизации 96кГц", "32-битный DSP Процессор", "24-битное А/Ц и Ц/А Преобразование"], desc: "Многоинтерфейсное дистанционное управление, поддержка до 250 устройств, с EQ, фильтрацией, задержкой и двойным управлением.", images: ["/images/1-5/2j4.jpg", "/images/1-5/2j6.jpg", "/images/1-5/4j6.jpg", "/images/1-5/4j8.jpg"] },
+            { id: 4, name: "Серия G 8+2 Секвенсор Питания", params: ["Макс. Входной Ток 30A", "Общая Выходная Мощность 8000W", "Интервал 1 Секунда между Каналами"], desc: "Применение: KTV, Бары, Конференц-проекты (может питать 3-4 усилителя 1000W-1500W).", images: ["/images/1-5/g508.jpg", "/images/1-5/g208-1.jpg", "/images/1-5/g208-2.jpg"] },
+            { id: 5, name: "Серия RS 209 16A Секвенсор Питания", params: ["Контакт Выходного Реле: 30A 277VAC", "Защита от Короткого Замыкания и Перегрузки", "Порт Управления RS-232", "Общая Емкость: 220V,45A, 8 Выходов (16A Макс. на Канал)"], desc: "Профессиональное секвенирование питания для стабильной и надежной работы аудиосистемы.", images: ["/images/1-5/rs209.jpg"] },
+            { id: 6, name: "Многоканальный Микшерный Пульт", params: ["Несколько Каналов и Моделей", "Эффекты DSP + MP3 + Bluetooth + USB Запись", "XLR Балансный Вход с Низким Шумом"], desc: "Совместимость с питанием 30W. Гибкий, бесшумный, быстрый отклик и низкое энергопотребление.", images: ["/images/1-5/t2.jpg", "/images/1-5/t3.jpg", "/images/1-5/t4.jpg"] },
+            { id: 7, name: "TF-1100 10-канальный Антенный Усилитель", params: ["Диапазон Несущей Частоты: 470-940МГц", "Внешний Блок Питания 12V/5A", "Независимая Регулировка Усиления"], desc: "Использует малошумящие компоненты для чистого сигнала с минимальными искажениями.", images: ["/images/1-5/tf1100-1.jpg", "/images/1-5/tf1100-2.jpg"] },
+            { id: 8, name: "TF-HT04 Антенный Усилитель для Беспроводных Систем", params: ["Диапазон РФ: 470-700МГц", "Увеличивает Рабочий Диапазон", "Компенсирует Потери Передачи"], desc: "Использует малошумящие компоненты для чистого сигнала с минимальными искажениями.", images: ["/images/1-5/tf04-1.jpg", "/images/1-5/tf04-2.jpg"] },
+            { id: 9, name: "Серия TF 4-канальный Антенный Усилитель", params: ["Диапазон Несущей Частоты: 470-940МГц", "Внешний Блок Питания 12V/5A"], desc: "Использует малошумящие компоненты для чистого усиления сигнала.", images: ["/images/1-5/tf800.jpg", "/images/1-5/tf890.jpg", "/images/1-5/tf960.jpg"] },
+            { id: 10, name: "Система Беспроводного Мониторинга", params: ["Дальняя Высокочастотная Антенная Передача", "Совместимость с Различными Звуковыми Картами", "1 Передатчик с Неограниченным Количеством Приемников"], desc: "UHF высококачественная беспроводная передача, низкая задержка, стабильная помехоустойчивость.", images: ["/images/1-5/jt1.jpg"] },
+            { id: 11, name: "Стоечный Многоканальный Микшерный Пульт", params: ["Несколько Каналов и Моделей", "Эффекты DSP + MP3 + Bluetooth + USB Запись", "XLR Балансный Вход с Низким Шумом"], desc: "Совместимость с питанием 30W. Гибкий, бесшумный, быстрый отклик и низкое энергопотребление.", images: ["/images/1-5/t1.jpg", "/images/1-5/t1-1.jpg"] },
+            { id: 12, name: "Интеллектуальный Вычислительный Центр", params: ["Обработка Аудио, Видео, Матрица, DSP, Управление, Секвенсор", "Воспроизведение, Запись и Видеоконференции", "Визуализированный Мониторинг Каналов"], desc: "Устройство «все-в-одном», объединяющее аудио, видео, матрицу, DSP, управление и секвенирование питания.", images: ["/images/1-5/dsp1010p.jpg"] },
+            { id: 13, name: "Секвенсор Питания", params: ["Управление MCU для Точной Синхронизации", "Автоматический Выключатель 80A", "LED Индикация Напряжения", "Порты RS-232 и Phoenix", "6 Каналов 12V/1.2A DC + USB 5V", "Независимые Кнопки и Индикаторы для Каждого Выхода"], desc: "Профессиональное устройство для безопасного и упорядоченного включения оборудования.", images: ["/images/1-5/dsp3000d.jpg"] },
+            { id: 14, name: "Цифровой Аудиопроцессор", params: ["10-канальный Аналоговый Вход/Выход", "AFC, AEC, ANS, AGC, PEQ, Задержка, Кроссовер, Матрица", "Удаленное Управление IoT", "До 16 Сцен"], desc: "Профессиональная DSP-обработка для превосходного качества звука в различных сценариях.", images: ["/images/1-5/dy14r.jpg"] },
+            { id: 15, name: "Хост Управления Оборудованием", params: ["Веб-Архитектура B/S", "Визуальная IoT Конфигурация", "Онлайн-Управление и Оповещения", "Многозонное Управление", "Интеграция с Видеонаблюдением"], desc: "Универсальная платформа для интеллектуальной эксплуатации оборудования.", images: ["/images/1-5/zk130k.jpg"] }
         ]
     };
 
     var navTranslations = {
-        zh: { nav_home: "返回首页", nav_profile: "公司介绍", nav_products: "产品中心", nav_articles: "企业资讯", nav_contact: "联系方式", bread_home: "首页", bread_products: "产品中心", bread_current: "会议系统系列", page_title: "会议系统系列", footer_copyright: "© 2005 LDMETING 恩平市凌动电子科技有限公司 保留所有权利。" },
-        en: { nav_home: "Home", nav_profile: "About Us", nav_products: "Products", nav_articles: "News", nav_contact: "Contact", bread_home: "Home", bread_products: "Products", bread_current: "Conference System Series", page_title: "Conference System Series", footer_copyright: "© 2005 LDMETING Enping Lingdong Electronic Technology Co., Ltd. All rights reserved." },
-        es: { nav_home: "Inicio", nav_profile: "Sobre Nosotros", nav_products: "Productos", nav_articles: "Noticias", nav_contact: "Contacto", bread_home: "Inicio", bread_products: "Productos", bread_current: "Serie de Sistemas de Conferencia", page_title: "Serie de Sistemas de Conferencia", footer_copyright: "© 2005 LDMETING Enping Lingdong Electronic Technology Co., Ltd. Todos los derechos reservados." },
-        ru: { nav_home: "Главная", nav_profile: "О нас", nav_products: "Продукты", nav_articles: "Новости", nav_contact: "Контакты", bread_home: "Главная", bread_products: "Продукты", bread_current: "Конференц-Системы", page_title: "Конференц-Системы", footer_copyright: "© 2005 LDMETING Enping Lingdong Electronic Technology Co., Ltd. Все права защищены." }
+        zh: { nav_home: "返回首页", nav_profile: "公司介绍", nav_products: "产品中心", nav_articles: "企业资讯", nav_contact: "联系方式", bread_home: "首页", bread_products: "产品中心", bread_current: "周边设备系列", page_title: "周边设备系列", footer_copyright: "© 2005 LDMETING 恩平市凌动电子科技有限公司 保留所有权利。" },
+        en: { nav_home: "Home", nav_profile: "About Us", nav_products: "Products", nav_articles: "News", nav_contact: "Contact", bread_home: "Home", bread_products: "Products", bread_current: "Peripheral Series", page_title: "Peripheral Series", footer_copyright: "© 2005 LDMETING Enping Lingdong Electronic Technology Co., Ltd. All rights reserved." },
+        es: { nav_home: "Inicio", nav_profile: "Sobre Nosotros", nav_products: "Productos", nav_articles: "Noticias", nav_contact: "Contacto", bread_home: "Inicio", bread_products: "Productos", bread_current: "Serie de Periféricos", page_title: "Serie de Periféricos", footer_copyright: "© 2005 LDMETING Enping Lingdong Electronic Technology Co., Ltd. Todos los derechos reservados." },
+        ru: { nav_home: "Главная", nav_profile: "О нас", nav_products: "Продукты", nav_articles: "Новости", nav_contact: "Контакты", bread_home: "Главная", bread_products: "Продукты", bread_current: "Периферийное Оборудование", page_title: "Периферийное Оборудование", footer_copyright: "© 2005 LDMETING Enping Lingdong Electronic Technology Co., Ltd. Все права защищены." }
     };
 
     function renderProducts(lang) {
@@ -294,25 +282,38 @@
 
             var paramsDiv = document.createElement('div');
             paramsDiv.className = 'product-params';
+
+            var descDiv = document.createElement('div');
+            descDiv.className = 'product-desc';
             product.params.forEach(function(p) {
                 var pTag = document.createElement('p');
                 pTag.textContent = p;
-                paramsDiv.appendChild(pTag);
+                descDiv.appendChild(pTag);
             });
-
             var descP = document.createElement('p');
-            descP.className = 'product-desc';
             descP.textContent = product.desc;
+            descDiv.appendChild(descP);
+
+            var toggleBtn = document.createElement('button');
+            toggleBtn.className = 'desc-toggle';
+            toggleBtn.textContent = '展开更多 ▼';
+
+            paramsDiv.appendChild(descDiv);
+            paramsDiv.appendChild(toggleBtn);
 
             info.appendChild(title);
             info.appendChild(paramsDiv);
-            info.appendChild(descP);
 
             card.appendChild(slider);
             card.appendChild(info);
             grid.appendChild(card);
 
             initSlider(slider);
+
+            toggleBtn.addEventListener('click', function() {
+                descDiv.classList.toggle('expanded');
+                this.textContent = descDiv.classList.contains('expanded') ? '收起 ▲' : '展开更多 ▼';
+            });
         });
     }
 
@@ -383,17 +384,6 @@
         localStorage.setItem('ldmeting-lang', lang);
     }
 
-    function handleImageErrors() {
-        document.querySelectorAll('.slider-item').forEach(function(img) {
-            var imgUrl = img.style.backgroundImage.replace(/url\(["']?(.*?)["']?\)/, '$1');
-            var testImg = new Image();
-            testImg.src = imgUrl;
-            testImg.onerror = function() {
-                img.style.backgroundImage = 'none';
-            };
-        });
-    }
-
     document.addEventListener('DOMContentLoaded', function() {
         document.querySelectorAll('.lang-switcher a').forEach(function(link) {
             link.addEventListener('click', function(e) {
@@ -402,9 +392,7 @@
             });
         });
         switchLanguage(currentLang);
-        setTimeout(handleImageErrors, 500);
     });
 </script>
 </body>
 </html>
-```
